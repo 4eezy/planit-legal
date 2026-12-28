@@ -1,0 +1,7 @@
+# Planit support and legal pages: https://planit-nyc.4eezy.workers.dev
+name = "planit-nyc"
+compatibility_date = "2026-06-01"
+workers_dev = true
+
+[assets]
+directory = "."
