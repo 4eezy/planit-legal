@@ -1,2 +1,3 @@
 # "I am in" without the app. With it, iOS opens the plan there instead.
-/in/* https://planit-render-pnt1.onrender.com/get 302
+# Straight to the listing: the main site can be asleep.
+/in/* https://apps.apple.com/us/app/id6799563768 302
